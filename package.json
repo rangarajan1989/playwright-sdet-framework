@@ -1,9 +1,17 @@
 {
+  "$schema": "https://json.schemastore.org/package.json",
   "name": "productionframework",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:ui": "npx playwright test --project=ui",
+    "test:hybrid": "npx playwright test --project=hybrid",
+    "test:api": "npx playwright test --project=api",
+    "typecheck": "tsc --noEmit",
+    "test:headed": "npx playwright test --headed",
+    "test": "npx playwright test"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
